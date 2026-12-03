@@ -1,0 +1,6 @@
+Запрос 4:
+INSERT INTO new_table (branch_code, department_code, day_of_week,
+                            start_time, end_time, break_start, break_end)
+SELECT *
+FROM work_schedules
+WHERE day_of_week IN ('Вторник', 'Четверг', 'Суббота');
