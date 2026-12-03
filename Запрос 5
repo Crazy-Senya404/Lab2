@@ -1,0 +1,4 @@
+Запрос 5:
+UPDATE new_table
+SET break_end = break_end + INTERVAL '1 hour'
+WHERE start_time < '10:00';
