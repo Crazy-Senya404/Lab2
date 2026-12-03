@@ -1,0 +1,3 @@
+Запрос 6 (хоть и смысла в моём случае не имеет): 
+DELETE FROM new_table
+WHERE LENGTH(postal_index) > 6;
