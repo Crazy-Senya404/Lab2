@@ -1,0 +1,10 @@
+Запрос 1:
+SELECT branch_code,
+       address,
+       city,
+       district,
+       postal_index,
+       phone
+FROM post_offices
+WHERE city = 'Москва'
+  AND postal_index LIKE '150%';
