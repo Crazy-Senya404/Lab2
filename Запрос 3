@@ -1,0 +1,14 @@
+Запрос 3:
+CREATE TABLE no_break_12_14 AS
+SELECT ws.branch_code,
+       po.postal_index,
+       ws.department_code,
+       ws.day_of_week,
+       ws.start_time,
+       ws.end_time,
+       ws.break_start,
+       ws.break_end
+FROM work_schedules ws
+JOIN post_offices po ON po.branch_code = ws.branch_code
+WHERE ws.break_end <= '12:00'
+   OR ws.break_start >= '14:00';
