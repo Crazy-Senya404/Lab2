@@ -1,0 +1,6 @@
+Запрос 2: 
+SELECT *
+FROM work_schedules
+WHERE (break_end <= '12:00' OR break_start >= '14:00')
+  AND start_time <= '12:00'
+  AND end_time   >= '14:00';
