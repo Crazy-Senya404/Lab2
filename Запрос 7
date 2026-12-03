@@ -1,0 +1,10 @@
+Запрос 7: 
+SELECT po.branch_code,
+       po.city,
+       COUNT(DISTINCT ws.department_code) AS weekend_departments
+FROM post_offices po
+LEFT JOIN work_schedules ws
+       ON ws.branch_code = po.branch_code
+      AND ws.day_of_week IN ('Суббота', 'Воскресенье')
+GROUP BY po.branch_code, po.city
+ORDER BY po.branch_code;
